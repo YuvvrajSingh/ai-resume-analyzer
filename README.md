@@ -2,6 +2,8 @@
 
 <div align="center">
 
+![Resumind Banner](public/readme/hero-banner.png)
+
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white&style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white&style=for-the-badge)
@@ -14,8 +16,6 @@
 [Explore Demo](#demo) • [Key Features](#features) • [Tech Stack](#tech-stack) • [Getting Started](#getting-started)
 
 </div>
-
-![Resumind Banner](public/readme/hero-banner.png)
 
 ## 📝 Overview
 
